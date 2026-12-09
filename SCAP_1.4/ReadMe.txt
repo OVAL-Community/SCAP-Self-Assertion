@@ -1,6 +1,6 @@
 SCAP 1.4 Self Assertion Readme
-Version 1.0
-09/24/2026 
+Version 1.0.1
+12/09/2026
 
 
 SCAP_1.4_Self_Assertion_Checklist.xlsx
