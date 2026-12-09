@@ -36,12 +36,19 @@
 				<xccdf:title>XCCDF Profile That References the Validation Content for the OCIL Test</xccdf:title>
 				<xccdf:description>a profile</xccdf:description>
 				<xccdf:select idref="xccdf_gov.nist_rule_V-14500" selected="true"/>
+				<xccdf:select idref="xccdf_gov.nist_rule_V-14501" selected="true"/>
 			</xccdf:Profile>
-			<xccdf:Rule id="xccdf_gov.nist_rule_V-14500" selected="false" severity="medium" weight="10.0">
+			<xccdf:Rule id="xccdf_gov.nist_rule_V-14500" selected="true" severity="medium" weight="10.0">
 				<xccdf:title>All Pass Questions</xccdf:title>
 				<xccdf:description>Answer all questions as indicated.</xccdf:description>
 				<xccdf:check system="http://scap.nist.gov/schema/ocil/2">
 					<xccdf:check-content-ref href="validation_program_ocil-ocil.xml" name="ocil:validation_program:questionnaire:1"/>
+				</xccdf:check>
+			</xccdf:Rule>
+			<xccdf:Rule id="xccdf_gov.nist_rule_V-14501" selected="true" severity="medium" weight="10.0">
+				<xccdf:title>All Fail Questions</xccdf:title>
+				<xccdf:description>Answer all questions as indicated.</xccdf:description>
+				<xccdf:check system="http://scap.nist.gov/schema/ocil/2">
 					<xccdf:check-content-ref href="validation_program_ocil-ocil.xml" name="ocil:validation_program:questionnaire:2"/>
 				</xccdf:check>
 			</xccdf:Rule>
