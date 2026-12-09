@@ -9,7 +9,7 @@
   <generator>
     <oval:product_name>Oval Test Content</oval:product_name>
     <oval:schema_version>5.12.3</oval:schema_version>
-    <oval:timestamp>2026-06-10T12:05:51</oval:timestamp>
+    <oval:timestamp>2026-12-09T12:05:51</oval:timestamp>
     <terms_of_use>NOTE: MITRE Content may be modified from original by NIWC Atlantic. Copyright (c) 2002-2011, The MITRE Corporation. All rights reserved. The contents of this file are subject to the license described in terms.txt.</terms_of_use>
   </generator>
   <definitions>
@@ -165,7 +165,7 @@
     </user_sid55_state>
   
     <user_sid55_state id="oval:navy.navwar.niwcatlantic.scc.windows.test:ste:10" version="1" comment="Filter for members of the Administrators Group" xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#windows">
-      <group>Administrators</group>
+      <group entity_check="at least one">Administrators</group>
     </user_sid55_state>
   </states>
 </oval_definitions>
