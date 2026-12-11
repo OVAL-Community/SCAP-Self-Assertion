@@ -131,7 +131,7 @@
     </registry_object>
     <registry_object id="oval:org.mitre.oval.test:obj:1040" version="1" comment="Retrieve a registry_object with a equal to 'HKEY_LOCAL_MACHINE', key pattern matches a regular expression, and name pattern matches a regular expression'." xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#windows">
       <hive>HKEY_LOCAL_MACHINE</hive>
-      <key operation="pattern match">^SOFTWARE\\Microsoft\\Windows NT\\CurrentVersi[^\\]*$</key>
+      <key operation="pattern match">^SOFTWARE\\Microsoft\\Windows NT\\CurrentVersi.*</key>
       <name operation="pattern match">^CurrentVersi.*$</name>
     </registry_object>
     <registry_object id="oval:org.mitre.oval.test:obj:1080" version="1" comment="Retrieve a registry_object with a hive equal to 'HKEY_LOCAL_MACHINE', key matches a fully anchored regular expression, and name equals 'CurrentVersion'." xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#windows">
